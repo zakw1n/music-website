@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Favourite Music</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>My Favourite Music</h1>
+      <p class="tagline">A running list of tracks, albums &amp; artists I keep coming back to.</p>
+    </header>
+
+    <!--
+      HOW TO ADD MUSIC:
+      Copy one <article class="card"> block below and edit:
+        - data-tags  : space-separated tags used by the filter buttons
+        - the <a href> : link to the track/album (Spotify, SoundCloud, YouTube, Bandcamp...)
+        - title / artist / note text
+      That's it. No build step — just refresh the page.
+    -->
+    <section class="filters" id="filters">
+      <button class="chip is-active" data-filter="all">All</button>
+      <button class="chip" data-filter="darkpsy">Darkpsy</button>
+      <button class="chip" data-filter="forest">Forest</button>
+      <button class="chip" data-filter="psytrance">Psytrance</button>
+      <button class="chip" data-filter="psytech">Psytech</button>
+      <button class="chip" data-filter="trance">Trance</button>
+      <button class="chip" data-filter="techno">Techno</button>
+      <button class="chip" data-filter="downtempo">Downtempo</button>
+      <button class="chip" data-filter="ambient">Ambient</button>
+      <button class="chip" data-filter="dnb">Drum &amp; Bass</button>
+      <button class="chip" data-filter="rock">Rock</button>
+      <button class="chip" data-filter="softrock">Soft Rock</button>
+      <button class="chip" data-filter="house">House</button>
+      <button class="chip" data-filter="garage">UK Garage</button>
+      <button class="chip" data-filter="dance">Dance</button>
+      <button class="chip" data-filter="experimental">Experimental</button>
+    </section>
+
+    <section class="grid" id="grid">
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3954415963/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Nature of Truth">
+          <img class="card-cover" src="images/cover-01.jpg" alt="Nature of Truth cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://ominousevolutionrecords.bandcamp.com/track/nature-of-truth" target="_blank" rel="noopener">Nature of Truth</a></h2>
+          <p class="card-artist">Isometric &amp; Forest Bamp</p>
+          <p class="card-note">Filthy and hectic!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=32813221/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Path of the Druid">
+          <img class="card-cover" src="images/cover-02.jpg" alt="Path of the Druid cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://chronozonerecords.bandcamp.com/track/path-of-the-druid" target="_blank" rel="noopener">Path of the Druid</a></h2>
+          <p class="card-artist">Synodic Period</p>
+          <p class="card-note">Hypnotic darkpsy — deep forest rollers.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2921718449/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Onward Mutation">
+          <img class="card-cover" src="images/cover-03.jpg" alt="Onward Mutation cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://drippingtalesrecords.bandcamp.com/track/onward-mutation" target="_blank" rel="noopener">Onward Mutation</a></h2>
+          <p class="card-artist">Mysmatic</p>
+          <p class="card-note">Twisted darkpsy — mutating low-end pressure.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="forest">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2477603903/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Dream Melody">
+          <img class="card-cover" src="images/cover-04.jpg" alt="Dream Melody cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Forest</span>
+          <h2 class="card-title"><a href="https://quadriviumrecords.bandcamp.com/track/dream-melody" target="_blank" rel="noopener">Dream Melody</a></h2>
+          <p class="card-artist">IDawa</p>
+          <p class="card-note">Forest psytrance — organic, dreamy night-forest rollers.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=383083487/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Entering Hoag&#x27;s Object">
+          <img class="card-cover" src="images/cover-05.jpg" alt="Entering Hoag&#x27;s Object cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://fanee.bandcamp.com/track/entering-hoags-object" target="_blank" rel="noopener">Entering Hoag's Object</a></h2>
+          <p class="card-artist">A Strange Wedding</p>
+          <p class="card-note">Techno — hypnotic, deep-space momentum.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3184667922/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Moto">
+          <img class="card-cover" src="images/cover-06.jpg" alt="Moto cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://neel.bandcamp.com/track/moto" target="_blank" rel="noopener">Moto</a></h2>
+          <p class="card-artist">Neel</p>
+          <p class="card-note">Techno — driving, atmospheric propulsion.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=814049670/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Root Mender">
+          <img class="card-cover" src="images/cover-07.jpg" alt="Root Mender cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://eastern-distributor.bandcamp.com/track/j-rmungandr-root-mender-2" target="_blank" rel="noopener">Root Mender</a></h2>
+          <p class="card-artist">Jörmungandr</p>
+          <p class="card-note">Techno — coiled, serpentine groove.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=559642023/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play CEMPT">
+          <img class="card-cover" src="images/cover-08.jpg" alt="CEMPT cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://beatspace-deviantforce.bandcamp.com/track/cempt" target="_blank" rel="noopener">CEMPT</a></h2>
+          <p class="card-artist">ChromArepo meets Rawar</p>
+          <p class="card-note">Darkpsy — gnarly, high-voltage forest mayhem.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=4218604566/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Uruk">
+          <img class="card-cover" src="images/cover-09.jpg" alt="Uruk cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://auberouge.bandcamp.com/track/uruk" target="_blank" rel="noopener">Uruk</a></h2>
+          <p class="card-artist">Feral &amp; Spekki Webu</p>
+          <p class="card-note">Techno — tribal, trance-laced hypnosis.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="downtempo">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1308502558/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Bloom">
+          <img class="card-cover" src="images/cover-10.jpg" alt="Bloom cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Downtempo</span>
+          <h2 class="card-title"><a href="https://freqbeats.bandcamp.com/track/bloom" target="_blank" rel="noopener">Bloom</a></h2>
+          <p class="card-artist">Freq</p>
+          <p class="card-note">Downtempo — lush, slow-blooming atmospheres.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1089250612/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Equus">
+          <img class="card-cover" src="images/cover-11.jpg" alt="Equus cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://floatrecords.bandcamp.com/track/equus" target="_blank" rel="noopener">Equus</a></h2>
+          <p class="card-artist">ASEC</p>
+          <p class="card-note">Techno — relentless, galloping warehouse drive.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1921317593/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Blue Light">
+          <img class="card-cover" src="images/cover-12.jpg" alt="Blue Light cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://glaskin.bandcamp.com/track/blue-light" target="_blank" rel="noopener">Blue Light</a></h2>
+          <p class="card-artist">GLASKIN</p>
+          <p class="card-note">Techno — cold, glowing peak-time energy.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2043761826/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Flip The Phase">
+          <img class="card-cover" src="images/cover-13.jpg" alt="Flip The Phase cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://molekul.bandcamp.com/track/flip-the-phase" target="_blank" rel="noopener">Flip The Phase</a></h2>
+          <p class="card-artist">Blame The Mono</p>
+          <p class="card-note">Techno — tight, phase-shifting groove.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=624286630/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Nord Dab">
+          <img class="card-cover" src="images/cover-14.jpg" alt="Nord Dab cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://monnomblack.bandcamp.com/track/nord-dab" target="_blank" rel="noopener">Nord Dab</a></h2>
+          <p class="card-artist">LDS</p>
+          <p class="card-note">Techno — raw, hard-edged northern pressure.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3323282442/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play I Love Sax">
+          <img class="card-cover" src="images/cover-15.jpg" alt="I Love Sax cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://undivulged.bandcamp.com/track/undivulged-i-love-sax" target="_blank" rel="noopener">I Love Sax</a></h2>
+          <p class="card-artist">Undivulged</p>
+          <p class="card-note">I can imagine playing this in a small club in the Netherlands.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1990782842/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Artigondyt inside Bikini Bottom">
+          <img class="card-cover" src="images/cover-16.jpg" alt="Artigondyt inside Bikini Bottom cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://horrordelic.bandcamp.com/track/transtech-artigondyt-inside-bikini-bottom-158" target="_blank" rel="noopener">Artigondyt inside Bikini Bottom</a></h2>
+          <p class="card-artist">Transtech</p>
+          <p class="card-note">This song is absolutely terrifying, but I love SpongeBob.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2317929670/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Nicotine Plus">
+          <img class="card-cover" src="images/cover-17.jpg" alt="Nicotine Plus cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://dunajsk1.bandcamp.com/track/nicotine-plus" target="_blank" rel="noopener">Nicotine Plus</a></h2>
+          <p class="card-artist">Dunajsk1</p>
+          <p class="card-note">Good weapon to have in the arsenal.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=734830256/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play CV is Dead">
+          <img class="card-cover" src="images/cover-18.jpg" alt="CV is Dead cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://oscarmulero-oficial.bandcamp.com/track/cv-is-dead" target="_blank" rel="noopener">CV is Dead</a></h2>
+          <p class="card-artist">Oscar Mulero</p>
+          <p class="card-note">I love the ambience in this track! Great break beat.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="rock">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3155797323/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play I&#x27;m The Mountain">
+          <img class="card-cover" src="images/cover-19.jpg" alt="I&#x27;m The Mountain cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Rock</span>
+          <h2 class="card-title"><a href="https://stonedjesus.bandcamp.com/track/im-the-mountain-extended" target="_blank" rel="noopener">I'm The Mountain</a></h2>
+          <p class="card-artist">Stoned Jesus</p>
+          <p class="card-note">Such a classic stoner rock song!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytrance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3845412513/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Twisted Reality">
+          <img class="card-cover" src="images/cover-20.jpg" alt="Twisted Reality cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytrance</span>
+          <h2 class="card-title"><a href="https://digitalom.bandcamp.com/track/twisted-reality" target="_blank" rel="noopener">Twisted Reality</a></h2>
+          <p class="card-artist">Djantrix and Twisted Reality</p>
+          <p class="card-note">Pure full-on mainstage goodness!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="house">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1689800219/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Harriet Tubman? feat. you">
+          <img class="card-cover" src="images/cover-21.jpg" alt="Harriet Tubman? feat. you cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">House</span>
+          <h2 class="card-title"><a href="https://harrynathan.bandcamp.com/track/harriet-tubman-feat-you" target="_blank" rel="noopener">Harriet Tubman? feat. you</a></h2>
+          <p class="card-artist">Harry Nathan</p>
+          <p class="card-note">A smooth house jam to get the day started!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3248165745/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play On Your Mind (Tom Baker Remix)">
+          <img class="card-cover" src="images/cover-22.jpg" alt="On Your Mind (Tom Baker Remix) cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://digitalstructures.bandcamp.com/track/on-your-mind-tom-baker-remix" target="_blank" rel="noopener">On Your Mind (Tom Baker Remix)</a></h2>
+          <p class="card-artist">Sammy Legs</p>
+          <p class="card-note">Takes me back to Pandora 2025 where I got to meet Tom Baker — such a sick guy!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=992044477/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Confused">
+          <img class="card-cover" src="images/cover-23.jpg" alt="Confused cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://dvs1klockworks.bandcamp.com/track/confused" target="_blank" rel="noopener">Confused</a></h2>
+          <p class="card-artist">DVS1</p>
+          <p class="card-note">My all-time favourite DVS1 track! Such a pleasure hearing him play at Mødular, Cape Town. Got to meet him too — a huge deal, since he was the final catalyst that propelled me into my DJ'ing journey. And his name is Zak!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="ambient">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1349219244/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Minecraft — Volume Alpha">
+          <img class="card-cover" src="images/cover-24.jpg" alt="Minecraft — Volume Alpha cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Ambient</span>
+          <h2 class="card-title"><a href="https://c418.bandcamp.com/album/minecraft-volume-alpha" target="_blank" rel="noopener">Minecraft — Volume Alpha</a></h2>
+          <p class="card-artist">C418</p>
+          <p class="card-note">I don't even need to explain this one. The legendary soundtrack to everyone's favourite game: Minecraft. Forever a classic, remembered by generations to come. Countless hours spent exploring with friends and by myself — and through it all, this soundtrack was there.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=3427276177/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Sueños Sintéticos">
+          <img class="card-cover" src="images/cover-25.jpg" alt="Sueños Sintéticos cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://illegalalienrecords.bandcamp.com/album/suen-os-sinteticos" target="_blank" rel="noopener">Sueños Sintéticos</a></h2>
+          <p class="card-artist">Dani Durán</p>
+          <p class="card-note">Absolutely killer alien techno!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3592383365/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Allien">
+          <img class="card-cover" src="images/cover-26.jpg" alt="Allien cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://illegalalienrecords.bandcamp.com/track/bimol-allien" target="_blank" rel="noopener">Allien</a></h2>
+          <p class="card-artist">Bimol</p>
+          <p class="card-note">Very busy track, lots of energy to drive home the peak of the night.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=4113699011/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Mastermind">
+          <img class="card-cover" src="images/cover-27.jpg" alt="Mastermind cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://arthurrobert.bandcamp.com/track/mastermind" target="_blank" rel="noopener">Mastermind</a></h2>
+          <p class="card-artist">Arthur Robert</p>
+          <p class="card-note">Although seeing him play live was highly disappointing, the guy still makes really good music.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="downtempo">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1004600170/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Midnight Ragas">
+          <img class="card-cover" src="images/cover-28.jpg" alt="Midnight Ragas cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Downtempo</span>
+          <h2 class="card-title"><a href="https://erichilton.bandcamp.com/album/midnight-ragas" target="_blank" rel="noopener">Midnight Ragas</a></h2>
+          <p class="card-artist">Eric Hilton</p>
+          <p class="card-note">I love every part of this album! Truly a masterpiece.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3910714517/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Mystic Mutants">
+          <img class="card-cover" src="images/cover-29.jpg" alt="Mystic Mutants cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://alchemycircle.bandcamp.com/track/mystic-mutants" target="_blank" rel="noopener">Mystic Mutants</a></h2>
+          <p class="card-artist">Alchemy Circle</p>
+          <p class="card-note">Absolutely filthy bassline! I cannot get over it.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dnb">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1956380827/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Let Them Know EP">
+          <img class="card-cover" src="images/cover-30.jpg" alt="Let Them Know EP cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Drum &amp; Bass</span>
+          <h2 class="card-title"><a href="https://stoicmusicberlin.bandcamp.com/album/skulder-mully-let-them-know-ep-sm005" target="_blank" rel="noopener">Let Them Know EP</a></h2>
+          <p class="card-artist">Skulder &amp; Mully</p>
+          <p class="card-note">Absolutely sleek liquid drum &amp; bass!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytrance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3752302652/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Fractal Universe">
+          <img class="card-cover" src="images/cover-31.jpg" alt="Fractal Universe cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytrance</span>
+          <h2 class="card-title"><a href="https://biobabas.bandcamp.com/track/fractal-universe-album-mix" target="_blank" rel="noopener">Fractal Universe</a></h2>
+          <p class="card-artist">Bio Babas</p>
+          <p class="card-note">I love how these guys focus purely on psychedelic sound — almost no drums to be found in this track. Takes me on a journey every time!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dnb">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2485041537/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Tinnies &amp; Ciggies">
+          <img class="card-cover" src="images/cover-32.jpg" alt="Tinnies &amp; Ciggies cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Drum &amp; Bass</span>
+          <h2 class="card-title"><a href="https://amoss.bandcamp.com/track/tinnies-ciggies" target="_blank" rel="noopener">Tinnies &amp; Ciggies</a></h2>
+          <p class="card-artist">Amoss</p>
+          <p class="card-note">Another speaker ripper sure to blow heads out the roof!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=3332588050/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Groovejet (If This Ain&#x27;t Love)">
+          <img class="card-cover" src="images/cover-33.jpg" alt="Groovejet (If This Ain&#x27;t Love) cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Dance</span>
+          <h2 class="card-title"><a href="https://defected.bandcamp.com/album/groovejet-if-this-aint-love-1" target="_blank" rel="noopener">Groovejet (If This Ain't Love)</a></h2>
+          <p class="card-artist">Spiller &amp; Sophie Ellis-Bextor</p>
+          <p class="card-note">One of my all-time favourite dance tracks! Really gets you feeling all warm inside and in the mood to groove with your lady.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dnb">
+        <button class="card-play" data-embed="https://www.youtube.com/embed/rsFDOGwkSv8" data-embed-kind="youtube" aria-label="Play Flight FM">
+          <img class="card-cover" src="images/cover-34.jpg" alt="Flight FM cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Drum &amp; Bass</span>
+          <h2 class="card-title"><a href="https://youtu.be/rsFDOGwkSv8?si=nnJNozcKskR-eAzI" target="_blank" rel="noopener">Flight FM</a></h2>
+          <p class="card-artist">Joy Orbison</p>
+          <p class="card-note">When this song came out, it took the world by storm! One of the filthiest bass breaks I've ever heard.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="house">
+        <button class="card-play" data-embed="https://www.youtube.com/embed/fM7eGDWkaV8" data-embed-kind="youtube" aria-label="Play Chut Hello">
+          <img class="card-cover" src="images/cover-35.jpg" alt="Chut Hello cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">House</span>
+          <h2 class="card-title"><a href="https://youtu.be/fM7eGDWkaV8?si=m25UF8irH1-DWRw5" target="_blank" rel="noopener">Chut Hello</a></h2>
+          <p class="card-artist">Emi Ömar</p>
+          <p class="card-note">Amazing intro to a super upbeat house track! Incredible dance journey.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1526968422/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Vrommeldehyde">
+          <img class="card-cover" src="images/cover-36.jpg" alt="Vrommeldehyde cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://ourmindsmusic.bandcamp.com/album/vrommeldehyde-2" target="_blank" rel="noopener">Vrommeldehyde</a></h2>
+          <p class="card-artist">Abra, Killawatt, Tersius, Highstyle, Psydewise &amp; Tystix</p>
+          <p class="card-note">Hands down one of the best snares of all time — it comes in around 01:40!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2221863841/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Stars Among Us">
+          <img class="card-cover" src="images/cover-37.jpg" alt="Stars Among Us cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://geozen.bandcamp.com/track/stars-among-us" target="_blank" rel="noopener">Stars Among Us</a></h2>
+          <p class="card-artist">Geozen</p>
+          <p class="card-note">This might be one of the darkest psytrance songs I've ever heard. Not sure when it would even be an appropriate time to play it!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=1737877801/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Terraforming Mars">
+          <img class="card-cover" src="images/cover-38.jpg" alt="Terraforming Mars cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://chaggarecords.bandcamp.com/track/terraforming-mars" target="_blank" rel="noopener">Terraforming Mars</a></h2>
+          <p class="card-artist">Fifs</p>
+          <p class="card-note">Filthy intro, will make you think!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytrance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1685233416/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Kojan EP">
+          <img class="card-cover" src="images/cover-39.jpg" alt="Kojan EP cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytrance</span>
+          <h2 class="card-title"><a href="https://bluehoursounds.bandcamp.com/album/kojan-ep" target="_blank" rel="noopener">Kojan EP</a></h2>
+          <p class="card-artist">Pepe's Bodega</p>
+          <p class="card-note">Absolutely love everything about this album, especially the composition and panning. Makes you feel like you are in another world!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=1111306469/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Bad Omen EP">
+          <img class="card-cover" src="images/cover-40.jpg" alt="Bad Omen EP cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://alpakamuzik.bandcamp.com/album/smooth-criminal-difaz-bad-omen-ep" target="_blank" rel="noopener">Bad Omen EP</a></h2>
+          <p class="card-artist">Smooth Criminal &amp; DiFaz</p>
+          <p class="card-note">Absolutely pumping techno bangers in this EP! Sure to wake up the dancefloor.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytech">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=4210425882/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Unknown Lucidity">
+          <img class="card-cover" src="images/cover-41.jpg" alt="Unknown Lucidity cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytech</span>
+          <h2 class="card-title"><a href="https://quantumforest.bandcamp.com/track/bensaid-unknow-lucidity" target="_blank" rel="noopener">Unknown Lucidity</a></h2>
+          <p class="card-artist">Bensaid</p>
+          <p class="card-note">All round fantastic psytech song to keep on the stick!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytrance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=2039636341/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Rise of the Rapacious Humanoid Disco Machines">
+          <img class="card-cover" src="images/cover-42.jpg" alt="Rise of the Rapacious Humanoid Disco Machines cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytrance</span>
+          <h2 class="card-title"><a href="https://beatspace-chronozone.bandcamp.com/track/rise-of-the-rapacious-humanoid-disco-machines" target="_blank" rel="noopener">Rise of the Rapacious Humanoid Disco Machines</a></h2>
+          <p class="card-artist">Primary Lab &amp; Champirolls</p>
+          <p class="card-note">So much love for this song! Incredibly danceable and energetic, and not to mention a thicc bassline.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="experimental">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=4156124821/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play shiny.non.definable.rarities.02">
+          <img class="card-cover" src="images/cover-43.jpg" alt="shiny.non.definable.rarities.02 cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Experimental</span>
+          <h2 class="card-title"><a href="https://fluxcollective.bandcamp.com/album/shiny-non-definable-rarities-02" target="_blank" rel="noopener">shiny.non.definable.rarities.02</a></h2>
+          <p class="card-artist">Various Artists</p>
+          <p class="card-note">A lot of candy in this release! My favourites have to be Wesh Magøl for sound design, Infiltration for its dirty driving goodness, and Chekpoint '00.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="experimental">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=3952075672/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Last Night&#x27;s Dream">
+          <img class="card-cover" src="images/cover-44.jpg" alt="Last Night&#x27;s Dream cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Experimental</span>
+          <h2 class="card-title"><a href="https://qeone.bandcamp.com/track/last-nights-dream" target="_blank" rel="noopener">Last Night's Dream</a></h2>
+          <p class="card-artist">Ina Kacz</p>
+          <p class="card-note">Something about this song tickles a certain part of my brain — could be the odd syncopation of the vocals and snare!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=658027749/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Information Is Exactly The System Of Control">
+          <img class="card-cover" src="images/cover-45.jpg" alt="Information Is Exactly The System Of Control cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://kabilacrew.bandcamp.com/track/ipotocaticac-information-is-exactly-the-system-of-control" target="_blank" rel="noopener">Information Is Exactly The System Of Control</a></h2>
+          <p class="card-artist">Ipotocaticac</p>
+          <p class="card-note">The woman speaking at the end of the track is extremely unnerving, and I love it!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="psytrance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=31523351/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play The James Monro Collection">
+          <img class="card-cover" src="images/cover-46.jpg" alt="The James Monro Collection cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Psytrance</span>
+          <h2 class="card-title"><a href="https://nanorecords.bandcamp.com/album/the-james-monro-collection" target="_blank" rel="noopener">The James Monro Collection</a></h2>
+          <p class="card-artist">James Monro</p>
+          <p class="card-note">One of the grooviest basslines I've ever heard! Every song packs a punch for a quality daytime set at a party.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="garage">
+        <button class="card-play" data-embed="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fgreshamusic%2Fbound-2-falling-in-dub-limited-free-dl&amp;color=%238b5cf6&amp;auto_play=true&amp;visual=false&amp;hide_related=true&amp;show_comments=false" data-embed-kind="soundcloud" aria-label="Play BOUND 2 FALLING IN DUB">
+          <img class="card-cover" src="images/cover-47.jpg" alt="BOUND 2 FALLING IN DUB cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">UK Garage</span>
+          <h2 class="card-title"><a href="https://soundcloud.com/greshamusic/bound-2-falling-in-dub-limited-free-dl" target="_blank" rel="noopener">BOUND 2 FALLING IN DUB</a></h2>
+          <p class="card-artist">GRESHA</p>
+          <p class="card-note">Absolute banger! Samples Kanye West's Bound 2 with vocals from Stormzy's Wiley Flow. Club banger!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="trance">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/track=422488438/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Running Through My Head (AYIM Remix)">
+          <img class="card-cover" src="images/cover-48.jpg" alt="Running Through My Head (AYIM Remix) cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Trance</span>
+          <h2 class="card-title"><a href="https://komet99.bandcamp.com/track/running-through-my-head-ayim-remix" target="_blank" rel="noopener">Running Through My Head (AYIM Remix)</a></h2>
+          <p class="card-artist">Komet99</p>
+          <p class="card-note">Very deep! Love the journey on this, and the sound design is really good.</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="darkpsy">
+        <button class="card-play" data-embed="https://bandcamp.com/EmbeddedPlayer/v=2/album=3754983308/size=large/tracklist=false/artwork=small/" data-embed-kind="bandcamp" aria-label="Play Outer Limits EP">
+          <img class="card-cover" src="images/cover-49.jpg" alt="Outer Limits EP cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Darkpsy</span>
+          <h2 class="card-title"><a href="https://ominousevolutionrecords.bandcamp.com/album/outer-limits-ep" target="_blank" rel="noopener">Outer Limits EP</a></h2>
+          <p class="card-artist">Multiview</p>
+          <p class="card-note">Very dark dancefloor rippers in this exquisite release!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dance">
+        <button class="card-play" data-embed="https://www.youtube.com/embed/KaZDR2yomgA" data-embed-kind="youtube" aria-label="Play Afterthought">
+          <img class="card-cover" src="images/cover-50.jpg" alt="Afterthought cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Dance</span>
+          <h2 class="card-title"><a href="https://youtu.be/KaZDR2yomgA?si=zYYSNP2qEXSRJJYU" target="_blank" rel="noopener">Afterthought</a></h2>
+          <p class="card-artist">Tame Impala</p>
+          <p class="card-note">Such a nice upbeat nu-dance song. Been listening to this album on repeat too!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="softrock">
+        <button class="card-play" data-embed="https://www.youtube.com/embed/4Zq-kkrKJF0" data-embed-kind="youtube" aria-label="Play Holding Back the Years">
+          <img class="card-cover" src="images/cover-51.jpg" alt="Holding Back the Years cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Soft Rock</span>
+          <h2 class="card-title"><a href="https://youtu.be/4Zq-kkrKJF0?si=OC_PBvHHBEwJcss0" target="_blank" rel="noopener">Holding Back the Years</a></h2>
+          <p class="card-artist">Simply Red</p>
+          <p class="card-note">I'll keeeeeep holding onnnn!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fvictorcalderone%2Fsets%2Fvictor-calderone-avision&color=%238b5cf6&auto_play=true&visual=false&hide_related=true&show_comments=false" data-embed-kind="soundcloud" aria-label="Play Chemical (Intro Mix)">
+          <img class="card-cover" src="images/cover-52.jpg" alt="Chemical (Intro Mix) cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://soundcloud.com/victorcalderone/sets/victor-calderone-avision" target="_blank" rel="noopener">Chemical (Intro Mix)</a></h2>
+          <p class="card-artist">Victor Calderone</p>
+          <p class="card-note">Would love to open an afters with this track!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="rock">
+        <button class="card-play" data-embed="https://open.spotify.com/embed/album/4gmKiB0dtmPWjzbDM5N7Jv" data-embed-kind="spotify" aria-label="Play Up To Here">
+          <img class="card-cover" src="images/cover-53.jpg" alt="Up To Here cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Rock</span>
+          <h2 class="card-title"><a href="https://open.spotify.com/album/4gmKiB0dtmPWjzbDM5N7Jv" target="_blank" rel="noopener">Up To Here</a></h2>
+          <p class="card-artist">The Tragically Hip</p>
+          <p class="card-note">My dad always had this album in his old Mercedes. Lovely listen for long road trips, with lyrics that touch every part of the soul. Classic blues-rock!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="techno">
+        <button class="card-play" data-embed="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fuser701224063%2Froots-julian-muller&color=%238b5cf6&auto_play=true&visual=false&hide_related=true&show_comments=false" data-embed-kind="soundcloud" aria-label="Play Roots">
+          <img class="card-cover" src="images/cover-54.jpg" alt="Roots cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Techno</span>
+          <h2 class="card-title"><a href="https://soundcloud.com/user701224063/roots-julian-muller" target="_blank" rel="noopener">Roots</a></h2>
+          <p class="card-artist">Julian Muller</p>
+          <p class="card-note">Bouncy, fun, energetic. Get the club going lekka!</p>
+        </div>
+      </article>
+
+      <article class="card" data-tags="dance">
+        <button class="card-play" data-embed="https://www.youtube.com/embed/2Hg3rNTVTRc" data-embed-kind="youtube" aria-label="Play Toi Et Moi">
+          <img class="card-cover" src="images/cover-55.jpg" alt="Toi Et Moi cover" loading="lazy" />
+          <span class="play-badge" aria-hidden="true">&#9654;</span>
+        </button>
+        <div class="card-body">
+          <span class="card-platform">Dance</span>
+          <h2 class="card-title"><a href="https://youtu.be/2Hg3rNTVTRc" target="_blank" rel="noopener">Toi Et Moi</a></h2>
+          <p class="card-artist">Paradis</p>
+          <p class="card-note">Even though I have no idea what he is saying, this is such a musical track that is always a pleasure to listen to!</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="foot">
+      <p>Made with care · <span id="count"></span> tracks and counting</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
