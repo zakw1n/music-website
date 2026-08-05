@@ -40,10 +40,18 @@ The user drops a music link to add to the site. They'll usually also give a **ge
    | Ambient | `ambient` |
    | Drum & Bass | `dnb` |
    | Rock | `rock` |
+   | Soft Rock | `softrock` |
    | House | `house` |
    | UK Garage | `garage` |
    | Dance | `dance` |
    | Experimental | `experimental` |
+   | Breakbeat | `breakbeat` |
+
+   This table can drift as chips are added. `index.html` is the source of truth — confirm with:
+   ```bash
+   grep -o 'data-filter="[a-z]*"' index.html | sed 's/.*="//;s/"//'
+   ```
+   If it disagrees with the table above, trust the grep and update the table in the same commit.
 
    For a **new** genre: pick a short lowercase slug (no spaces/symbols), and add a chip to the `<section class="filters">` block before its closing `</section>`:
    ```html
